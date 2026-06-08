@@ -1,0 +1,1225 @@
+[
+  {
+    "id": "7597003459665072686",
+    "name": "直爽女大",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "coldness",
+      "happy",
+      "hate",
+      "sad"
+    ],
+    "lokiEffectId": "178740584"
+  },
+  {
+    "id": "7597329882745410057",
+    "name": "低音炮",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "coldness",
+      "excited"
+    ],
+    "lokiEffectId": "178740547"
+  },
+  {
+    "id": "7597328708042494473",
+    "name": "英气飒姐",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "depressed"
+    ],
+    "lokiEffectId": "178740559"
+  },
+  {
+    "id": "7597330049687097866",
+    "name": "阳光小男孩",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "少年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "excited"
+    ],
+    "lokiEffectId": "178740539"
+  },
+  {
+    "id": "7597329938055696906",
+    "name": "纯净女声",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "coldness",
+      "depressed"
+    ],
+    "lokiEffectId": "178740535"
+  },
+  {
+    "id": "7597330727050416666",
+    "name": "温柔软妹",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "coldness",
+      "comfort",
+      "depressed",
+      "entertainment",
+      "fear",
+      "happy",
+      "hate",
+      "news",
+      "sad",
+      "shy",
+      "surprised"
+    ],
+    "lokiEffectId": "178740519"
+  },
+  {
+    "id": "7597330678136443418",
+    "name": "黛玉",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "depressed",
+      "happy",
+      "hate",
+      "sad",
+      "shy",
+      "tender",
+      "tension"
+    ],
+    "lokiEffectId": "178740557"
+  },
+  {
+    "id": "7597330622431892014",
+    "name": "明媚女声",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "advertising",
+      "angry",
+      "coldness",
+      "comfort",
+      "depressed",
+      "entertainment",
+      "fear",
+      "happy",
+      "hate",
+      "news",
+      "sad",
+      "shy",
+      "surprised",
+      "tension"
+    ],
+    "lokiEffectId": "178740527"
+  },
+  {
+    "id": "7597330555054592521",
+    "name": "含蓄女声",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "advertising",
+      "angry",
+      "coldness",
+      "comfort",
+      "depressed",
+      "entertainment",
+      "fear",
+      "happy",
+      "hate",
+      "news",
+      "shy",
+      "surprised"
+    ],
+    "lokiEffectId": "178740520"
+  },
+  {
+    "id": "7597330495910711854",
+    "name": "紫薇",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "coldness",
+      "depressed",
+      "happy",
+      "hate",
+      "sad",
+      "surprised",
+      "tender"
+    ],
+    "lokiEffectId": "178740555"
+  },
+  {
+    "id": "7597330443867787822",
+    "name": "猴哥",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "中年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "entertainment",
+      "excited",
+      "news",
+      "surprised",
+      "tension"
+    ],
+    "lokiEffectId": "178740529"
+  },
+  {
+    "id": "7597330401786335790",
+    "name": "蜡笔小新",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "少年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "advertising",
+      "angry",
+      "coldness",
+      "comfort",
+      "depressed",
+      "fear",
+      "happy",
+      "hate",
+      "sad",
+      "shy",
+      "tender",
+      "tension"
+    ],
+    "lokiEffectId": "178740553"
+  },
+  {
+    "id": "7597330350674547251",
+    "name": "八戒Pro",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "中年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "happy",
+      "sad"
+    ],
+    "lokiEffectId": "178740545"
+  },
+  {
+    "id": "7597330306718241290",
+    "name": "动漫海绵",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "少年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "advertising",
+      "angry",
+      "comfort",
+      "happy",
+      "hate",
+      "sad",
+      "surprised"
+    ],
+    "lokiEffectId": "178740582"
+  },
+  {
+    "id": "7597330240997691950",
+    "name": "聪慧胖仔",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "coldness",
+      "happy",
+      "hate",
+      "surprised",
+      "tension"
+    ],
+    "lokiEffectId": "178740524"
+  },
+  {
+    "id": "7597330191790117427",
+    "name": "糯音女孩",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "少年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "coldness",
+      "depressed",
+      "hate"
+    ],
+    "lokiEffectId": "178740561"
+  },
+  {
+    "id": "7597330126698713609",
+    "name": "憨萌福娃",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "少年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "fear",
+      "tension"
+    ],
+    "lokiEffectId": "178740523"
+  },
+  {
+    "id": "7597329815800123954",
+    "name": "TVB女声Pro",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "happy",
+      "hate",
+      "news",
+      "sad",
+      "surprised",
+      "tension"
+    ],
+    "lokiEffectId": "178740521"
+  },
+  {
+    "id": "7597329730446037550",
+    "name": "爽快小哥",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "coldness",
+      "depressed",
+      "excited",
+      "surprised"
+    ],
+    "lokiEffectId": "178740525"
+  },
+  {
+    "id": "7597329680416379419",
+    "name": "低沉大叔",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "中年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "coldness",
+      "depressed",
+      "excited",
+      "fear",
+      "hate",
+      "tension"
+    ],
+    "lokiEffectId": "178740522"
+  },
+  {
+    "id": "7597329616751039026",
+    "name": "飒爽少侠",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "coldness",
+      "excited",
+      "hate",
+      "surprised",
+      "tension"
+    ],
+    "lokiEffectId": "178740526"
+  },
+  {
+    "id": "7597329550942409254",
+    "name": "权威精英男",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "coldness",
+      "depressed",
+      "happy",
+      "hate",
+      "tension"
+    ],
+    "lokiEffectId": "178740565"
+  },
+  {
+    "id": "7597329485985223214",
+    "name": "优雅女声",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "coldness",
+      "depressed",
+      "fear",
+      "happy",
+      "tension"
+    ],
+    "lokiEffectId": "178740534"
+  },
+  {
+    "id": "7597329385917518345",
+    "name": "狐媚姐姐",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "surprised",
+      "tension"
+    ],
+    "lokiEffectId": "178740532"
+  },
+  {
+    "id": "7597329321715307035",
+    "name": "呆萌小男孩",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "少年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "happy"
+    ],
+    "lokiEffectId": "178740567"
+  },
+  {
+    "id": "7597329213435154971",
+    "name": "将门女将",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "coldness",
+      "sad",
+      "tension"
+    ],
+    "lokiEffectId": "178740540"
+  },
+  {
+    "id": "7597329155633451558",
+    "name": "成熟御姐",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "中年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "coldness",
+      "depressed",
+      "fear",
+      "tension"
+    ],
+    "lokiEffectId": "178740536"
+  },
+  {
+    "id": "7597329046812234250",
+    "name": "灵动甜妹",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "coldness",
+      "depressed",
+      "happy",
+      "hate"
+    ],
+    "lokiEffectId": "178740590"
+  },
+  {
+    "id": "7597328986699469338",
+    "name": "威严老爷子",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "老年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "coldness",
+      "excited",
+      "fear"
+    ],
+    "lokiEffectId": "178740568"
+  },
+  {
+    "id": "7597328904042320394",
+    "name": "深夜博客",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "coldness",
+      "depressed",
+      "excited",
+      "fear",
+      "happy",
+      "hate",
+      "sad",
+      "surprised"
+    ],
+    "lokiEffectId": "178740552"
+  },
+  {
+    "id": "7597328834844693001",
+    "name": "慈祥奶奶",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "老年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "coldness",
+      "excited",
+      "fear",
+      "hate"
+    ],
+    "lokiEffectId": "178740575"
+  },
+  {
+    "id": "7597328596478202419",
+    "name": "妩媚熟女",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "coldness",
+      "tension"
+    ],
+    "lokiEffectId": "178740564"
+  },
+  {
+    "id": "7597009953852756490",
+    "name": "正气女声",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "angry"
+    ],
+    "lokiEffectId": "178740549"
+  },
+  {
+    "id": "7597006397452063270",
+    "name": "清冷女主",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "coldness",
+      "happy",
+      "hate",
+      "surprised"
+    ],
+    "lokiEffectId": "178740562"
+  },
+  {
+    "id": "7597006330401919515",
+    "name": "冷酷女生",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "hate"
+    ],
+    "lokiEffectId": "178740530"
+  },
+  {
+    "id": "7597006244389327411",
+    "name": "成熟总裁",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "中年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "coldness",
+      "happy",
+      "hate",
+      "surprised"
+    ],
+    "lokiEffectId": "178740542"
+  },
+  {
+    "id": "7597006172771586569",
+    "name": "气质阿姨",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "中年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "coldness",
+      "depressed",
+      "happy"
+    ],
+    "lokiEffectId": "178740550"
+  },
+  {
+    "id": "7597006062675300874",
+    "name": "皇上",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "中年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "advertising",
+      "angry",
+      "coldness",
+      "comfort",
+      "excited",
+      "happy",
+      "hate",
+      "news",
+      "tender",
+      "tension"
+    ],
+    "lokiEffectId": "178740533"
+  },
+  {
+    "id": "7597005988335456818",
+    "name": "温婉女生",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "depressed"
+    ],
+    "lokiEffectId": "178740531"
+  },
+  {
+    "id": "7597005874686595594",
+    "name": "老实小哥",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "coldness",
+      "depressed",
+      "fear",
+      "surprised"
+    ],
+    "lokiEffectId": "178740537"
+  },
+  {
+    "id": "7597005810589241865",
+    "name": "孤傲公子",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "coldness",
+      "depressed",
+      "excited",
+      "fear",
+      "happy",
+      "surprised"
+    ],
+    "lokiEffectId": "178740528"
+  },
+  {
+    "id": "7597005746466722330",
+    "name": "傲娇霸总",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "中年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "happy",
+      "hate"
+    ],
+    "lokiEffectId": "178740558"
+  },
+  {
+    "id": "7597005676115661321",
+    "name": "开朗男大",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "depressed",
+      "excited",
+      "fear",
+      "happy",
+      "hate",
+      "sad",
+      "surprised"
+    ],
+    "lokiEffectId": "178740544"
+  },
+  {
+    "id": "7597005607765283378",
+    "name": "暖心哥哥",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "depressed",
+      "fear",
+      "happy",
+      "hate"
+    ],
+    "lokiEffectId": "178740538"
+  },
+  {
+    "id": "7597005479771902515",
+    "name": "慈祥爷爷",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "老年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "depressed",
+      "excited",
+      "fear",
+      "happy"
+    ],
+    "lokiEffectId": "178740586"
+  },
+  {
+    "id": "7597005419134849587",
+    "name": "温柔叔叔",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "中年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "coldness",
+      "hate",
+      "surprised"
+    ],
+    "lokiEffectId": "178740587"
+  },
+  {
+    "id": "7597005358120309275",
+    "name": "软糯少女音",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "少年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "coldness",
+      "depressed",
+      "hate"
+    ],
+    "lokiEffectId": "178740569"
+  },
+  {
+    "id": "7597005254638440987",
+    "name": "妩媚女声",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "fear",
+      "happy",
+      "surprised"
+    ],
+    "lokiEffectId": "178740570"
+  },
+  {
+    "id": "7597005173025673755",
+    "name": "清亮男声Pro",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "coldness",
+      "depressed",
+      "excited",
+      "happy",
+      "surprised"
+    ],
+    "lokiEffectId": "178740576"
+  },
+  {
+    "id": "7597005101122720306",
+    "name": "甜软萌妹",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "depressed",
+      "hate",
+      "sad",
+      "surprised"
+    ],
+    "lokiEffectId": "178740548"
+  },
+  {
+    "id": "7597005026761904690",
+    "name": "稳重男声",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "中年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "coldness",
+      "excited",
+      "happy",
+      "hate",
+      "sad"
+    ],
+    "lokiEffectId": "178740543"
+  },
+  {
+    "id": "7597004927570809390",
+    "name": "清润女声",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "coldness",
+      "happy",
+      "sad",
+      "surprised"
+    ],
+    "lokiEffectId": "178740546"
+  },
+  {
+    "id": "7597004865990038067",
+    "name": "豪放男子",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "中年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "coldness",
+      "excited",
+      "happy",
+      "surprised"
+    ],
+    "lokiEffectId": "178740556"
+  },
+  {
+    "id": "7597004797014708745",
+    "name": "邻居阿姨",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "中年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "coldness",
+      "depressed",
+      "surprised"
+    ],
+    "lokiEffectId": "178740541"
+  },
+  {
+    "id": "7597004714751824422",
+    "name": "亲切伯伯",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "中年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "happy",
+      "surprised"
+    ],
+    "lokiEffectId": "178740580"
+  },
+  {
+    "id": "7597004609592234522",
+    "name": "清甜女声",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "angry",
+      "depressed",
+      "happy"
+    ],
+    "lokiEffectId": "178740551"
+  },
+  {
+    "id": "7597004543045407241",
+    "name": "严厉大叔",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "中年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "surprised"
+    ],
+    "lokiEffectId": "178740554"
+  },
+  {
+    "id": "7597004476456636938",
+    "name": "温和女声",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "青年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "女"
+    },
+    "emotions": [
+      "neutral",
+      "happy"
+    ],
+    "lokiEffectId": "178740572"
+  },
+  {
+    "id": "7597004393837236774",
+    "name": "乖巧男孩",
+    "effectType": 209,
+    "itemPlatform": 1,
+    "tags": {
+      "age": "少年",
+      "language": "普通话",
+      "accent": "多情感",
+      "gender": "男"
+    },
+    "emotions": [
+      "neutral",
+      "angry"
+    ],
+    "lokiEffectId": "178740577"
+  }
+]
